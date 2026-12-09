@@ -130,22 +130,6 @@ function Residents() {
               <p className="form-description">
                 Ready to apply? Fill out our application form <a href="https://docs.google.com/forms/d/e/1FAIpQLSfUmaAkJAw0D7R3LviHody_RbH5JchRVHGtA8UgExzSorRUqg/viewform?usp=dialog" target="_blank">here</a> to get started.
               </p>
-              {/* <div className="google-form-embed">
-                <iframe
-                  src="https://docs.google.com/forms/d/e/1FAIpQLSe_PLACEHOLDER_FORM_ID/viewform?embedded=true"
-                  width="100%"
-                  height="600"
-                  frameBorder="0"
-                  marginHeight="0"
-                  marginWidth="0"
-                  title="Bayit Application Form"
-                >
-                  Loading form...
-                </iframe>
-              </div>
-              <p className="form-note">
-                Having trouble with the form? <a href="https://docs.google.com/forms/d/e/1FAIpQLSe_PLACEHOLDER_FORM_ID/viewform" target="_blank" rel="noopener noreferrer">Open it in a new tab</a>
-              </p> */}
             </div>
           </div>
         </div>

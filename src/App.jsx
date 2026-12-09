@@ -26,9 +26,7 @@ function App() {
       <Press />
       <Residents />
       <Spotify />
-      <div style={{ width: '100vw', height: '100vh' }}>
-        <Archive />
-      </div>
+      <Archive />
       <Contact />
       <Footer />
     </div>

@@ -43,9 +43,9 @@ function Press() {
     return (
         <section id="press" className="press">
             <div className="container">
-                <h2>Read About Us Online</h2>
+                <h2>The Bayit in the Press!</h2>
                 <p className="press-subtitle">
-                    See what others are saying about cooperative living and the Bayit community
+                    Check out some articles we've been featured in over the years.
                 </p>
 
                 <div className="articles-grid">
@@ -73,7 +73,7 @@ function Press() {
                 <div className="press-contact">
                     <h3>Media Inquiries</h3>
                     <p>
-                        Interested in writing about the Bayit or cooperative living?
+                        Interested in writing about the Bayit or cooperative living? We love to talk!
                         <a href="mailto:bayitrecruiter@gmail.com"> Contact us</a> for interviews and information.
                     </p>
                 </div>

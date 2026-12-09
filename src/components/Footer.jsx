@@ -7,7 +7,7 @@ function Footer() {
         <div className="footer-content">
           <div className="footer-section">
             <h4>Beit Ephraim Food Co-Op</h4>
-            <p>Building community through cooperative living since 1972</p>
+            <p>Living cooperatively and Jewishly since 1972</p>
           </div>
 
           <div className="footer-section">
@@ -30,7 +30,7 @@ function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p>&copy; 2025 Beit Ephraim Food Co-Op.</p>
+          <p>&copy; 2026 Beit Ephraim Food Co-Op.</p>
         </div>
       </div>
     </footer>
