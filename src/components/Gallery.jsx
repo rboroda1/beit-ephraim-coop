@@ -4,7 +4,7 @@ import homecomingImage from '../assets/images/gallery/bayitniks-at-homecoming.jp
 import cookingImage from '../assets/images/gallery/cooking-communal-meal.jpeg'
 import craftImage from '../assets/images/gallery/craft-night.jpeg'
 import fridgeImage from '../assets/images/gallery/friends-in-walk-in-fridge.jpeg'
-import dogImage from '../assets/images/gallery/temporary-bayit-dog.jpeg'
+import sukkahImage from '../assets/images/gallery/sukkah.jpeg'
 import hikeImage from '../assets/images/gallery/urban-hike-excursion.jpeg'
 
 function Gallery() {
@@ -37,9 +37,9 @@ function Gallery() {
     },
     {
       id: 5,
-      title: "Temporary Bayit Dog",
-      description: "The dog is temporary, and so is this picture",
-      src: dogImage
+      title: "Sukkot Dinner",
+      description: "During Sukkot, we have dinner in the Sukkah every night",
+      src: sukkahImage
     },
     {
       id: 6,
